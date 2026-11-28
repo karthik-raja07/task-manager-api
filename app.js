@@ -8,6 +8,12 @@ app.use(cors({
     origin: "http://localhost:5173"
 }));
 
+app.get("/", (req, res) => {
+    res.json({
+        message: "Welcome to Task Manager API"
+    });
+});
+
 app.get("/health", (req, res) => {
     res.status(200).json({
         status: "OK",
