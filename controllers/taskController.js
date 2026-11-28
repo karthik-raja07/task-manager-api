@@ -1,6 +1,6 @@
 
 const mongoose = require("mongoose");
-const Task = require("../models/Task");
+const Task = require("../models/task");
 const User = require("../models/user");
 
 // Helper function for safe text searching
